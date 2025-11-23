@@ -1,0 +1,1 @@
+function iniciarApp(){buscarPorFecha()}function buscarPorFecha(){document.querySelector("#fecha").addEventListener("input",function(n){const e=n.target.value;window.location.href=`/admin?fecha=${e}`})}alert("Error al eliminar la cita"),document.addEventListener("DOMContentLoaded",function(){iniciarApp()});
